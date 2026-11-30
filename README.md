@@ -1,16 +1,37 @@
-## Hi there 👋
+# Herman Kepani Jr.
 
-<!--
-**hermankepani2/hermankepani2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**RE-WIRED** — Rewire your brain. Learn. Reinvent.
 
-Here are some ideas to get you started:
+I'm Herman Kepani Jr., founder of Kepani Digital LLC in Hawaiʻi. After 11 years in Wailea resorts and 10 years in security, I'm rewiring my career into Identity and Access Management (IAM) and cybersecurity.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+
+- **Identity and Access Management (IAM)** — Okta, Microsoft Entra ID
+- **IDaaS and secure SaaS** for Hawaiʻi small businesses
+- **AI consulting** — helping 60+ entrepreneurs start over with AI
+
+## Featured projects
+
+- **AccessGuard 808** — Access reviews for Hawaiʻi small businesses. Real Okta single sign-on with passkey and MFA.
+- **Okta IAM Directory Setup** — Three users, groups, apps, and sign-in tested end to end.
+- **Microsoft Entra ID SC-900 Journey** — Learning Entra ID, module by module, toward SC-900.
+- **HIPAA and IAM — Healthcare Foundations** — How physical healthcare security (HMSA) maps to digital IAM.
+- **Windows PC Installs** — Setting up a Windows PC for a second career in cybersecurity, one command at a time.
+- **Kepani Digital IAM Blog** — My IAM journey, projects, and portfolio home.
+
+## Currently learning
+
+- Microsoft Entra ID — SC-900 (target Jan/Feb 2027)
+- SailPoint Identity University — Identity Security Administrator path
+- Security+ and CHPA next
+
+## Education
+
+- Leeward Community College — AA Liberal Arts, Distance, Spring 2027
+- Next: WGU B.S. Cybersecurity and Information Assurance
+
+## Connect
+
+- Website: kepanidigital.org
+- Blog: kepanidigitaliam.blogspot.com
+- LinkedIn: linkedin.com/in/hermankepani2
