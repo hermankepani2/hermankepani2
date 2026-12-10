@@ -9,6 +9,7 @@ I'm Herman Kepani Jr., founder of Kepani Digital LLC in Hawaiʻi. After 11 years
 - **Identity and Access Management (IAM)** — Okta, Microsoft Entra ID
 - **IDaaS and secure SaaS** for Hawaiʻi small businesses
 - **AI consulting** — helping 60+ entrepreneurs start over with AI
+- **AI Fluency for Nonprofits** — helping Hawaiʻi nonprofits become AI fluent, free of charge for a small number of select organizations. Free guide: https://fourd-nonprofits.lovable.app
 
 ## Featured projects
 
@@ -18,11 +19,12 @@ I'm Herman Kepani Jr., founder of Kepani Digital LLC in Hawaiʻi. After 11 years
 - **HIPAA and IAM — Healthcare Foundations** — How physical healthcare security (HMSA) maps to digital IAM.
 - **Windows PC Installs** — Setting up a Windows PC for a second career in cybersecurity, one command at a time.
 - **Kepani Digital IAM Blog** — My IAM journey, projects, and portfolio home.
+- **4D Non-Profits** — Free AI guide for nonprofits using the 4D Framework (Delegation, Description, Discernment, Diligence). Live at https://fourd-nonprofits.lovable.app.
 
 ## Currently learning
 
 - Microsoft Entra ID — SC-900 (target Jan/Feb 2027)
-- SailPoint Identity University — Identity Security Administrator path
+- SailPoint Identity University — Identity Security Administrator path, after SC-900
 - Security+ and CHPA next
 
 ## Education
