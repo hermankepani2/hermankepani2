@@ -23,9 +23,11 @@ I'm Herman Kepani Jr., founder of Kepani Digital LLC in Hawaiʻi. After 11 years
 
 ## Currently learning
 
-- Microsoft Entra ID — SC-900 (target Jan/Feb 2027)
-- SailPoint Identity University — Identity Security Administrator path, after SC-900
-- Security+ and CHPA next
+- Quantum Sequrity Academy — Quantum Security (in progress)
+- Microsoft Entra ID — SC-900 (target January 2027)
+- Microsoft 365 Copilot — AB-900 (target February 2027)
+- CHPA — HIPAA designation (target March 2027)
+- CompTIA Security+ (Summer 2027, via Good Jobs Hawaiʻi)
 
 ## Education
 
